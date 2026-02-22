@@ -1,0 +1,9 @@
+[project]
+name = "heic-to-jpg-converter"
+version = "0.1.0"
+description = "A simple command-line tool to convert HEIC images to JPG format"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow-heif>=1.2.1",
+]
